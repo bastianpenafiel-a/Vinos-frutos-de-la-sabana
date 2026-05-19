@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+}
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #6e2424;
+}
+
+.logo img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.menu{
+    display: flex;
+    gap: 30px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: rgb(99, 30, 30);
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    color: #c4c4c4;
+}
+
+.inicio{
+    width: 100%;
+    height: 100vh;
+    background-image: url("img/imagen1-pagina.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.inicio::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.contenido-inicio{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.contenido-inicio h1{
+    font-size: clamp(35px, 6vw, 65px);
+    max-width: 900px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.contenido-inicio h1:hover{
+    color: #c4c4c4;
+}
+
+.boton{
+    display: inline-block;
+    padding: 15px 35px;
+    background: #6e2424;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.boton:hover{
+    background: #ac3838;
+    transform: scale(1.05);
+}
+
+.contenedor-cards{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 50px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.4s;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card h2{
+    color: #6e2424;
+    margin-bottom: 20px;
+}
+
+.card p{
+    color: #555;
+    line-height: 1.6;
+}
+
+.galeria{
+    width: 100%;
+    padding: 80px 50px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.galeria h2{
+    font-size: 45px;
+    color: #6e2424;
+    margin-bottom: 50px;
+}
+
+.contenedor-galeria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contenedor-galeria img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.contenedor-galeria img:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+footer{
+    width: 100%;
+    background: #4b1515;
+    color: white;
+    padding: 60px 20px 30px;
+    text-align: center;
+}
+
+.footer-contenido{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-contenido h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.footer-contenido p{
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.footer-contacto{
+    margin-top: 30px;
+}
+
+.footer-contacto p{
+    margin: 10px 0;
+}
+
+.footer-redes{
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-redes a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-redes a:hover{
+    color: #c4c4c4;
+}
+
+.footer-copy{
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 20px;
+}
+
+.footer-copy p{
+    font-size: 15px;
+    color: #ddd;
+}
+
+@media(max-width: 768px){
+
+    header{
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .menu{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contenido-inicio h1{
+        font-size: 40px;
+    }
+
+    .contenedor-galeria{
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinos Frutos de la Sabana | Catálogo</title>
+
+  <!-- Tipografías elegantes de Google Fonts -->
+  <link href__="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Hoja de estilos externa -->
+<link rel="stylesheet" href="/Frutosdelasabana/css/styleindex.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="header">
+    <div class="header-inner">
+
+      <!-- Logo: al hacer clic va a index.html -->
+      <a href__="index.html" class="link_logo">
+        <img src="IMG/logo.png" id="logo" alt="">
+      </a>
+
+      <!-- Ícono de hamburguesa (3 líneas) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Menú desplegable (oculto por defecto) -->
+    <nav class="nav-menu" id="nav-menu">
+      <a href__="index.html">Inicio</a>
+      <a href__="catalogo.html">Catálogo</a>
+      <a href__="quienes-somos.html">Quiénes Somos</a>
+      <a href__="elaboracion.html">Elaboración</a>
+      <a href__="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ===================== MAIN ===================== -->
+  <main>
+
+    <!-- Título de la sección -->
+    <div class="section-title">
+      <h1>Catálogo Artesanal</h1>
+      <div class="gold-line"></div>
+      <p>Descubre nuestra colección de vinos elaborados con pasión en el corazón de la sabana.</p>
+    </div>
+
+    <!-- Contenedor del carrusel -->
+    <div class="contenedor_carrusel">
+
+      <!-- Flecha izquierda -->
+      <button class="nav-btn prev" id="prevBtn" aria-label="Anterior">&#10094;</button>
+
+      <!-- Pista del carrusel (aquí van las tarjetas) -->
+      <div class="carousel-track-wrapper">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- ---- TARJETA 1 ---- -->
+          <section class="carta_vino">
+            <div class="interior">
+              <img
+                src="img/Corozo.png"
+                alt="Vino_corozo"
+                class="wine-img"
+                
+              />
+              <div class="overlay">
+                <h2 class="wine-name">Vino de Corozo</h2>
+                <button
+                  class="btn-more"
+                  onclick="abrirModal(
+                    'Vino de Corozo',
+                    'Un vino artesanal intenso y afrutado, elaborado con corozo de la región sabanera. Su sabor dulce y aroma natural crean una experiencia elegante y refrescante al paladar.',
+                    'Corozo natural, agua, azúcar y fermentación artesanal sin químicos añadidos, Rico en vitaminas A, B, C y E.',
+                    'Ideal para acompañar aperitivos, tablas de quesos, frutas frescas y preparar sangrías.'
+                  )"
+                >
+                  Conocer Más
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ---- TARJETA 2 ---- -->
+          <section class="carta_vino">
+            <div class="interior">
+              <img
+                src="img/Corozo Rosado.png"
+                alt="Corozo Rosado"
+                class="wine-img"
+              />
+              <div class="overlay">
+                <h2 class="wine-name">Vino Corozo Rosado</h2>
+                <button
+                  class="btn-more"
+                  onclick="abrirModal(
+                    'Vino de Corozo Rosado',
+                    'Delicado y sofisticado, este vino rosado combina notas dulces con un ligero toque ácido que aporta frescura y equilibrio.',
+                    'Corozo rosado natural, agua, azúcar y proceso de fermentación artesanal.',
+                    'Perfecto para celebraciones, postres suaves, frutas y reuniones especiales.'
+                  )"
+                >
+                  Conocer Más
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ---- TARJETA 3 ---- -->
+          <section class="carta_vino">
+            <div class="interior">
+              <img
+                src="img/Vino nispero.png"
+                alt="Vino Nispero"
+                class="wine-img"
+              />
+              <div class="overlay">
+                <h2 class="wine-name">Vino De Nispero</h2>
+                <button
+                  class="btn-more"
+                  onclick="abrirModal(
+                    'Vino De Nispero',
+                    'Un vino suave y aromático que conserva la esencia natural del níspero, ofreciendo un sabor dulce y elegante.',
+                    'Níspero natural, agua, azúcar y fermentación artesanal sin conservantes químicos.',
+                    'Ideal para acompañar carnes blancas, pollo, pescado y cenas elegantes.'
+                  )"
+                >
+                  Conocer Más
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ---- TARJETA 4 ---- -->
+          <section class="carta_vino">
+            <div class="interior">
+              <img
+                src="img/VIno Torombolo.png"
+                alt="Vino Torombolo"
+                class="wine-img"
+              />
+              <div class="overlay">
+                <h2 class="wine-name">Vino de Torombolo</h2>
+                <button
+                  class="btn-more"
+                  onclick="abrirModal(
+                    'Vino De Torombolo',
+                    'Vino blanco artesanal con un perfil fresco y delicadamente dulce, perfecto para compartir momentos especiales.',
+                    'Torombolo natural, agua, azúcar y fermentación tradicional artesanal.',
+                    'Excelente acompañante para mariscos, pescado, pollo y comidas ligeras.'
+                  )"
+                >
+                  Conocer Más
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ---- TARJETA 5 ---- -->
+          <section class="carta_vino">
+            <div class="interior">
+              <img
+                src="img/Vino Toronja.png"
+                alt="Vino Toronja"
+                class="wine-img"
+              />
+              <div class="overlay">
+                <h2 class="wine-name">Vino De Toronja</h2>
+                <button
+                  class="btn-more"
+                  onclick="abrirModal(
+                    'Vino De Toronja',
+                    'Refrescante y cítrico, este vino artesanal destaca por su equilibrio entre dulzura y frescura natural.',
+                    'Toronja natural, agua, azúcar y fermentación artesanal.',
+                    'Ideal para carnes blancas, aperitivos frescos y reuniones sociales.'
+                  )"
+                >
+                  Conocer Más
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ---- TARJETA 6 ---- -->
+          <section class="carta_vino">
+            <div class="interior">
+              <img
+                src="img/Guayaba Agria.png"
+                alt="Guayaba Agria"
+                class="wine-img"
+              />
+              <div class="overlay">
+                <h2 class="wine-name">Vino Guayaba Agria</h2>
+                <button
+                  class="btn-more"
+                  onclick="abrirModal(
+                    'Vino De Guayaba Agria',
+                    'Una mezcla única de notas dulces y ácidas que brinda un sabor exótico y versátil, ideal para experiencias diferentes.',
+                    'Guayaba agria natural, agua, azúcar y proceso artesanal de fermentación.',
+                    'Perfecto para cócteles, postres, salsas y momentos especiales.'
+                  )"
+                >
+                  Conocer Más
+                </button>
+              </div>
+            </div>
+          </section>
+
+        </div><!-- fin carousel-track -->
+      </div><!-- fin carousel-track-wrapper -->
+
+      <!-- Flecha derecha -->
+      <button class="nav-btn next" id="nextBtn" aria-label="Siguiente">&#10095;</button>
+    </div><!-- fin carousel-container -->
+
+    <!-- Puntos indicadores -->
+    <div class="dots" id="dots"></div>
+
+  </main>
+
+  <!-- ===================== MODAL ===================== -->
+  <!-- Ventana emergente con detalle del vino -->
+  <div class="modal-overlay" id="modalOverlay" onclick="cerrarModal(event)">
+    <div class="modal-box">
+
+      <!-- Botón cerrar (X) -->
+      <button class="modal-close" onclick="cerrarModal()">&times;</button>
+
+      <!-- Contenido dinámico del modal -->
+      <h2 id="modal-nombre"></h2>
+      <div class="gold-line"></div>
+      <p id="modal-descripcion"></p>
+
+      <div class="modal-detalle">
+        <div class="modal-item">
+          <span class="modal-label">Ingredientes</span>
+          <span id="modal-ingredientes"></span>
+        </div>
+        <div class="modal-item">
+          <span class="modal-label">Maridaje</span>
+          <span id="modal-maridaje"></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+ 
+  <footer>
+    <p>Vinos Frutos de la Sabana</p>
+    <p>"Transformamos las Frutas De Nuestra Region En Un Delicios Vino Artesanal"</p>
+    <p>&copy; 2026 Todos los derechos reservados. El exceso de alcohol es perjudicial para la salud.</p>
+  </footer>
+
+ 
+  <script src="/Java/logic.js"> 
+  </script>
+
+</body>
+</html>
